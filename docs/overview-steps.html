@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports (no 1) - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+        <th>Number</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>PortalFirma</td>
+        <td>1</td>
+      <td>22 ago 2025, 12:09</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">definici&oacute;nPasos.FirmarDocumento.presiona_el_bot&oacute;n_siguiente_para_ir_a(java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="783271000">0.783</td>
+              <td class="duration" data-value="783271000">0.829</td>
+              <td class="duration" data-value="3133084000">3.133</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.FirmarDocumento.se_muestra_el_mensaje(java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="639774000">0.639</td>
+              <td class="duration" data-value="639774000">0.700</td>
+              <td class="duration" data-value="2559096000">2.559</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.Inicializador.setUp()</td>
+              <td>4</td>
+              <td class="duration" data-value="994725">0.000</td>
+              <td class="duration" data-value="994725">0.002</td>
+              <td class="duration" data-value="3978900">0.003</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.Inicializador.tearDown()</td>
+              <td>4</td>
+              <td class="duration" data-value="325396125">0.325</td>
+              <td class="duration" data-value="325396125">0.424</td>
+              <td class="duration" data-value="1301584500">1.301</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.TransferenciaDeVeh&iacute;culo.cierra_el_popup_compartir_el_proceso()</td>
+              <td>4</td>
+              <td class="duration" data-value="532963050">0.532</td>
+              <td class="duration" data-value="532963050">1.277</td>
+              <td class="duration" data-value="2131852200">2.131</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.TransferenciaDeVeh&iacute;culo.cierra_el_popup_tipo_de_firmantes()</td>
+              <td>4</td>
+              <td class="duration" data-value="536142325">0.536</td>
+              <td class="duration" data-value="536142325">0.686</td>
+              <td class="duration" data-value="2144569300">2.144</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.TransferenciaDeVeh&iacute;culo.el_usuario_ingresa_a_la_p&aacute;gina_test_portal_firma_para_transferencia_de_veh&iacute;culo()</td>
+              <td>4</td>
+              <td class="duration" data-value="3249771225">3.249</td>
+              <td class="duration" data-value="3249771225">4.493</td>
+              <td class="duration" data-value="12999084900">12.999</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.TransferenciaDeVeh&iacute;culo.selecciona_en_comprador_la_opci&oacute;n(java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="86225275">0.086</td>
+              <td class="duration" data-value="86225275">0.091</td>
+              <td class="duration" data-value="344901100">0.344</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.TransferenciaDeVeh&iacute;culo.selecciona_en_seleccione_el_tipo_de_contrato_la_opci&oacute;n(java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="960026375">0.960</td>
+              <td class="duration" data-value="960026375">1.290</td>
+              <td class="duration" data-value="3840105500">3.840</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">definici&oacute;nPasos.TransferenciaDeVeh&iacute;culo.selecciona_en_vendedor_la_opci&oacute;n(java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="83916675">0.083</td>
+              <td class="duration" data-value="83916675">0.091</td>
+              <td class="duration" data-value="335666700">0.335</td>
+              <td class="passed">100.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>10</td>
+            <td>40</td>
+            <td class="duration">0.719</td>
+            <td class="duration">12.999</td>
+            <td class="duration">28.793</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>
